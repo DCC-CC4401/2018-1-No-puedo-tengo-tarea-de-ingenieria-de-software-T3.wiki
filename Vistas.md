@@ -53,3 +53,11 @@ Parte del landing page del administrador.
 Permite monitorear y aceptar/rechazar las resevas hechas por los usuarios.
 
 Requisitos relacionados: R7, R8, R54, R55, R56
+
+## Vistas adicionales
+### baseGeneric.html
+Template base del que deben extender todas las paginas.
+
+Incluye el header.
+
+Requisitos relacionados: R23
