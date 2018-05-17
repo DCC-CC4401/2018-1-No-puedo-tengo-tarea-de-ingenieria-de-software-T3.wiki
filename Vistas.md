@@ -47,7 +47,7 @@ Incluye versiones diferentes para administrador y persona natural.
 
 Requisitos relacionados: R25, R26, R28
 
-### reservas
+### /reservas
 Parte del landing page del administrador.
 
 Permite monitorear y aceptar/rechazar las resevas hechas por los usuarios.
