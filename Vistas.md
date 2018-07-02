@@ -6,7 +6,7 @@ Las vistas se organizaran de la siguiente manera:
 * /login
 * /crearusuario
 * /articulos
-* /articulos/id
+* /fichaArticulo?id=#id
 * /espacios
 * /perfil/id
 * /reservas
