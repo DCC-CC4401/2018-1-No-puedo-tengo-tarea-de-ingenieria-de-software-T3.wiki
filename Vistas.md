@@ -6,9 +6,9 @@ Las vistas se organizaran de la siguiente manera:
 * /login
 * /crearusuario
 * /articulos
-* /fichaArticulo?id=#id
+* /fichaArticulo?idart=#id
 * /espacios
-* /perfil/id
+* /perfil
 * /reservas
 
 ### /login
@@ -26,7 +26,7 @@ Pagina que permite buscar articulos.
 
 Requisitos relacionados: R5, R16, R17
 
-### /articulos/id
+### /fichaArticulo?idart=#id
 Ficha de un articulo.
 
 Las reservas se realizan aqui.
@@ -40,7 +40,7 @@ Pagina que permite realizar reservas de espacios y revisar su disponibilidad act
 
 Requisitos relacionados: R18, R19, R20, R51
 
-### /perfil/id
+### /perfil
 Perfil de un usuario.
 
 Incluye versiones diferentes para administrador y persona natural.
